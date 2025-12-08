@@ -59,6 +59,7 @@ void controlUserInput() {
   stdin.lineMode = false;
   _subscription = stdin.listen((data) {
     int key = data.first;
+    
     switch (key) {
       case 119: // W – поворот фигуры
         rotateBlock();
